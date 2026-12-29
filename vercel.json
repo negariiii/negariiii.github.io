@@ -1,0 +1,8 @@
+{
+  "framework": null,
+  "buildCommand": "npm run build && node scripts/build-vercel.mjs",
+  "outputDirectory": "dist",
+  "functions": {
+    "api/studio-generate.js": { "maxDuration": 60 }
+  }
+}

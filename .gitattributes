@@ -1,0 +1,4 @@
+*.pdf binary
+assets/*-OFL.txt -whitespace
+vendor/gherkin-LICENSES.txt -whitespace
+vendor/gherkin.mjs -whitespace

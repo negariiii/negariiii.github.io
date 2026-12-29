@@ -1,0 +1,15 @@
+{
+  "name": "quality-playground",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/check.mjs",
+    "start": "node scripts/serve.mjs",
+    "test": "node --test scripts/*.test.mjs",
+    "test:browser": "node scripts/browser-smoke.cjs",
+    "test:studio-browser": "node scripts/studio-browser.cjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.58.2"
+  }
+}

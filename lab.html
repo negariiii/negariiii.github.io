@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; worker-src 'self' blob:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quality Playground | Negar Tehrani</title>
+  <meta name="description" content="Free browser-based QA labs for API testing, automation, exploratory testing, accessibility, performance, and simulated AI testing.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Quality Playground">
+  <meta property="og:description" content="Test realistic demo applications and practice software quality engineering.">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="playground.css">
+  <script src="site.js" defer></script>
+  <script src="lab.js" defer></script>
+</head>
+<body class="workspace-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="workspace-header">
+    <div class="frame">
+      <a class="wordmark workspace-brand" href="index.html">
+        <span class="workspace-mark" aria-hidden="true"><span></span></span>
+        Quality Playground
+      </a>
+      <a class="workspace-return" href="index.html">Negar’s portfolio <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <div class="frame workspace-frame">
+    <details class="workspace-menu" open>
+      <summary>Browse labs</summary>
+      <nav class="workspace-rail" aria-label="Labs">
+        <a href="practice.html">QA Practice Lab</a>
+        <a href="lab.html?lab=ai">AI Testing Lab</a>
+        <a href="lab.html?lab=api">API Testing Lab</a>
+        <a href="lab.html?lab=bugs">Bug Hunting Lab</a>
+        <a href="lab.html?lab=automation">Automation Playground</a>
+        <a href="lab.html?lab=accessibility">Accessibility Lab</a>
+        <a href="lab.html?lab=performance">Performance Lab</a>
+        <a href="lab.html?lab=tools">Free QA Tools</a>
+        <a href="lab.html?lab=studio">QA Test Case Studio</a>
+        <a href="lab.html?lab=learning">Learning &amp; Progress</a>
+      </nav>
+    </details>
+    <main class="workspace-main" id="main" tabindex="-1">
+      <div class="lab-title">
+        <a class="text-link" href="index.html#practice">All labs</a>
+        <h1 id="page-title">Quality Playground</h1>
+        <p id="page-description"></p>
+      </div>
+      <p id="lab-status" role="status"></p>
+      <div id="lab-root"></div>
+      <noscript><p>Enable JavaScript to run the playground. The <a href="practice.html">QA Practice Lab</a> includes written examples you can read without it.</p></noscript>
+    </main>
+  </div>
+  <div class="frame">
+    <footer><span>Quality Playground · Negar Tehrani</span><a href="index.html#follow">Follow QA updates</a></footer>
+  </div>
+</body>
+</html>

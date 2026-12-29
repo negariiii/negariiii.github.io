@@ -1,89 +1,213 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; worker-src 'self' blob:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Negar Anisi Tehrani</title>
-  <meta name="description" content="Negar Anisi Tehrani, software test engineer focused on QA, API testing, and Cypress automation.">
-
+  <title>Negar Tehrani | Software Test Engineer</title>
+  <meta name="description" content="Negar Tehrani is a software test engineer focused on test design, API testing, and Cypress automation. Explore her projects and practical QA labs.">
   <meta property="og:type" content="profile">
-  <meta property="og:title" content="Negar Anisi Tehrani">
-  <meta property="og:description" content="Software test engineer focused on QA, API testing, and Cypress automation.">
+  <meta property="og:title" content="Negar Tehrani | Software Test Engineer">
+  <meta property="og:description" content="QA engineering projects, regression testing, and interactive tools in Quality Playground.">
   <meta property="og:url" content="https://negariiii.github.io/">
-  <meta property="og:image" content="https://negariiii.github.io/photo.jpg">
-
+  <link rel="canonical" href="https://negariiii.github.io/">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="alternate" type="application/rss+xml" title="Negar's QA Notes" href="feed.xml">
   <link rel="stylesheet" href="style.css">
-
+  <link rel="stylesheet" href="portfolio.css">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Negar Anisi Tehrani",
-    "url": "https://negariiii.github.io/",
-    "description": "Software test engineer focused on QA, API testing, and Cypress automation.",
-    "sameAs": [
-      "https://www.linkedin.com/in/negar-tehranii"
-    ]
-  }
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Negar Tehrani",
+      "url": "https://negariiii.github.io/",
+      "jobTitle": "Software Test Engineer",
+      "sameAs": ["https://www.linkedin.com/in/negar-tehranii", "https://github.com/negariiii"]
+    }
   </script>
 </head>
-<body>
-  <div class="frame">
+<body class="portfolio">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="portfolio-header">
+    <div class="frame bar">
+      <a class="wordmark identity" href="index.html" aria-current="page"><span class="monogram" aria-hidden="true">NT</span> Negar Tehrani</a>
+      <nav aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#practice">Playground</a>
+        <a href="#about">About</a>
+      </nav>
+      <a class="button secondary header-contact" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
 
-    <header class="bar">
-      <span class="badge">QA &amp; TEST AUTOMATION &middot; OPEN TO COLLABORATION</span>
-      <span class="bar-right" aria-hidden="true">&#9679;</span>
-    </header>
-
-    <main>
-      <section class="hero">
-        <div class="hero-text">
-          <h1>Negar Anisi Tehrani</h1>
-          <p class="role">Software test engineer &middot; QA, API testing and Cypress automation</p>
+  <main id="main" tabindex="-1">
+    <section class="frame portfolio-hero" aria-labelledby="headline">
+      <div class="hero-copy">
+        <p class="meta hero-role"><span aria-hidden="true"></span> Software Test Engineer</p>
+        <h1 id="headline">Negar<br>Tehrani<span>.</span></h1>
+        <p class="hero-lead">I turn product requirements into tests teams can run.</p>
+        <p class="hero-description">I turn product rules into test cases, validate API behavior in Postman, and build Cypress checks for critical user journeys.</p>
+        <div class="actions hero-actions">
+          <a class="button" href="#work">Explore selected work <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#about">More about me</a>
         </div>
-        <img src="photo.jpg" alt="Negar Anisi Tehrani" class="avatar" width="150" height="180">
-      </section>
+        <ul class="profile-links" aria-label="Professional links">
+          <li><a href="cv.pdf" download>CV <span aria-hidden="true">↓</span></a></li>
+          <li><a href="https://www.linkedin.com/in/negar-tehranii">LinkedIn <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://github.com/negariiii">GitHub <span aria-hidden="true">↗</span></a></li>
+          <li><a href="mailto:negar.tehranii1998@gmail.com">Email <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
 
-      <hr class="divider">
+      <aside class="evidence" aria-labelledby="evidence-heading">
+        <div class="evidence-case-label"><span>QA workflow</span><span>Test Case Studio</span></div>
+        <div class="evidence-copy"><h2 id="evidence-heading">From task to test cases.</h2><p>Bring a product task, acceptance criteria, or a public site URL.</p></div>
+        <table aria-label="Studio workflow"><thead><tr><th scope="col">Step</th><th scope="col">Output</th></tr></thead><tbody>
+          <tr><th scope="row">Describe the feature</th><td>Requirements</td></tr>
+          <tr><th scope="row">Review coverage</th><td>Test cases</td></tr>
+          <tr><th scope="row">Export your work</th><td>Excel or Gherkin</td></tr>
+        </tbody></table>
+        <a class="evidence-action" href="lab.html?lab=studio">Open QA Test Case Studio <span aria-hidden="true">↗</span></a>
+      </aside>
+    </section>
 
-      <section class="about" id="about" aria-labelledby="about-heading">
-        <div class="about-label">
-          <span class="num">01</span>
-          <h2 id="about-heading">About</h2>
-        </div>
-        <div class="about-text">
-          <p>
-            I'm a software test engineer with about five years of experience, currently at SnappTrip
-            and before that at DrDr.ir (now roobera.com). I studied Industrial Engineering at Alzahra
-            University. Most of my days go to testing booking and payment flows, checking APIs in
-            Postman, and writing Cypress tests; at SnappTrip I built a small QA dashboard that runs
-            my automated tests so the team can see quickly if something breaks. I like finding the
-            case nobody thought of, and writing bug reports clear enough that a developer can fix
-            the problem without a long back-and-forth. I'm ISTQB certified (Foundation Level) and an
-            ISO 9001:2015 internal auditor.
-          </p>
+    <section class="frame portfolio-section" id="work" aria-labelledby="work-heading">
+      <div class="section-intro">
+        <h2 id="work-heading">Selected work</h2>
+        <p>Public projects using fictional apps and sample data.</p>
+      </div>
 
-          <div class="links">
-            <a class="btn" href="https://www.linkedin.com/in/negar-tehranii" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.4c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg>
-              View my LinkedIn
-              <span class="arrow" aria-hidden="true">&rarr;</span>
-            </a>
-            <a class="btn-outline" href="cv.pdf" target="_blank" rel="noopener">
-              <span class="cv-tag" aria-hidden="true">PDF</span>
-              CV
-            </a>
-            <a class="email" href="mailto:negar.tehranii1998@gmail.com">negar.tehranii1998@gmail.com</a>
+      <div class="case-grid">
+        <article class="case-card case-card-featured">
+          <p class="meta">Quality Playground · QA automation</p>
+          <h3>Automation Playground</h3>
+          <p>Practice browser automation on sample forms, dialogs, file inputs, and a table with simulated loading and error states.</p>
+          <div class="flow" aria-label="Automation workflow">
+            <span>Choose a fixture</span><span aria-hidden="true">→</span><span>Write an assertion</span><span aria-hidden="true">→</span><span>Check the result</span>
           </div>
+          <details class="case-details">
+            <summary>Engineering notes</summary>
+            <dl>
+              <dt>Examples</dt><dd>Playwright and Cypress walkthroughs use stable selectors and observable UI states.</dd>
+              <dt>Practice</dt><dd>Try a slow response, an error, and recovery without a fixed wait.</dd>
+            </dl>
+          </details>
+          <a class="text-link case-link" href="lab.html?lab=automation">Open Automation Playground <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="case-card">
+          <p class="meta">Quality Playground · QA productivity</p>
+          <h3>QA Test Case Studio</h3>
+          <p>Turn product requirements into an editable test suite and review coverage before handing it to the team.</p>
+          <details class="case-details"><summary>Read the test strategy</summary><p>Trace each confirmed outcome to its source, flag assumptions, and export the cases in the format your team uses.</p></details>
+          <a class="text-link case-link" href="lab.html?lab=studio">Open the Studio <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="frame portfolio-section profile-section" id="experience" aria-labelledby="experience-heading">
+      <div class="section-intro">
+        <h2 id="experience-heading">Experience</h2>
+        <p>I work across manual testing, API validation, and automation, from the first testable requirement through regression.</p>
+      </div>
+      <div class="experience-grid">
+        <div class="experience-list">
+          <article>
+            <p class="meta">Oct 2025 – Present</p>
+            <h3>Software Test Engineer</h3>
+            <p>Design functional and regression tests, verify API behavior in Postman, and build Cypress checks.</p>
+          </article>
+          <article>
+            <p class="meta">Sep 2021 – Sep 2025</p>
+            <h3>Software Test Engineer <span>· DrDr.ir</span></h3>
+            <p>Tested the web application and APIs, prepared test cases, reported defects, and began writing Cypress automation.</p>
+          </article>
         </div>
-      </section>
-    </main>
+        <aside class="expertise" aria-labelledby="expertise-heading">
+          <h3 id="expertise-heading">Technical skills</h3>
+          <dl>
+            <div><dt>Test design</dt><dd>Functional, integration, and regression testing</dd></div>
+            <div><dt>API testing</dt><dd>Postman, validation, and response assertions</dd></div>
+            <div><dt>Automation</dt><dd>Cypress end-to-end testing</dd></div>
+            <div><dt>Defect reporting</dt><dd>Jira, reproduction steps, and test evidence</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
 
-    <footer>
-      <span>Projects &amp; Test Suites &middot; coming soon</span>
-      <span class="foot-right">02</span>
-    </footer>
+    <section class="playground-band" id="practice" aria-labelledby="practice-heading">
+      <div class="frame">
+        <div class="section-intro">
+          <div><p class="meta">Tools and interactive exercises</p><h2 id="practice-heading">Quality Playground</h2></div>
+          <p>Try a QA workflow, compare your findings with a worked example, or use one of the free browser-based tools.</p>
+        </div>
+        <div class="launch-grid">
+          <a href="lab.html?lab=studio"><strong>QA Test Case Studio</strong><span>Turn a product task into editable test cases</span><span class="launch-arrow" aria-hidden="true">↗</span></a>
+          <a href="practice.html"><strong>QA Practice Lab</strong><span>Payment API exercise</span><span class="launch-arrow" aria-hidden="true">↗</span></a>
+          <a href="lab.html?lab=bugs"><strong>Bug Hunting Lab</strong><span>Store and account manager</span><span class="launch-arrow" aria-hidden="true">↗</span></a>
+          <a href="lab.html?lab=api"><strong>API Testing Lab</strong><span>Simulated shopping API</span><span class="launch-arrow" aria-hidden="true">↗</span></a>
+          <a href="lab.html?lab=automation"><strong>Automation Playground</strong><span>Playwright and Cypress practice</span><span class="launch-arrow" aria-hidden="true">↗</span></a>
+          <a href="lab.html?lab=tools"><strong>Free QA Tools</strong><span>15 tools for day-to-day QA</span><span class="launch-arrow" aria-hidden="true">↗</span></a>
+          <a href="lab.html?lab=learning"><strong>Learning &amp; Progress</strong><span>Graded exercises by level</span><span class="launch-arrow" aria-hidden="true">↗</span></a>
+        </div>
+        <div class="more-labs" aria-label="More playground labs">
+          <a href="lab.html?lab=ai">AI Testing Lab <span aria-hidden="true">↗</span></a>
+          <a href="lab.html?lab=accessibility">Accessibility Lab <span aria-hidden="true">↗</span></a>
+          <a href="lab.html?lab=performance">Performance Lab <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
 
-  </div>
+    <section class="frame portfolio-section" id="learn" aria-labelledby="learn-heading">
+      <article class="learning-note" id="boundary-values">
+        <div>
+          <p class="meta">Manual testing guide</p>
+          <h2 id="learn-heading">Think in boundaries.</h2>
+        </div>
+        <div>
+          <h3>Find the edge of a product rule</h3>
+          <p>For a documented limit, choose an input just below it, one at the limit, and one just above it. Write down what should happen in each case and flag any outcome the requirements leave open.</p>
+          <a class="text-link" href="lab.html?lab=studio">Design your tests in Studio <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+    </section>
+
+    <section class="frame portfolio-section about-section" id="about" aria-labelledby="about-heading">
+      <div class="section-intro"><h2 id="about-heading">About me</h2></div>
+      <div class="experience-grid">
+        <div class="about-copy">
+          <p>I’m Negar Tehrani, a software test engineer. I previously tested healthcare software at DrDr.ir, now roobera.com.</p>
+          <p>I start with the rule the user depends on, test the boundary cases, and document what happened so someone else can reproduce it. I automate the checks the team needs to repeat with each release.</p>
+          <a class="text-link" href="#work">See an example of my test design <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="expertise">
+          <h3>Education &amp; certifications</h3>
+          <dl>
+            <div><dt>Alzahra University</dt><dd>B.Sc. in Industrial Engineering</dd></div>
+            <div><dt>ISTQB</dt><dd>Certified Tester Foundation Level</dd></div>
+            <div><dt>ISO 9001:2015</dt><dd>Internal Auditor</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="frame portfolio-section contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="contact-inner" id="follow">
+        <div><p class="meta">Contact</p><h2 id="contact-heading">Let’s talk about QA.</h2><p>Get in touch about testing, automation, or a software quality project.</p></div>
+        <div class="actions">
+          <a class="button" href="mailto:negar.tehranii1998@gmail.com">Email me <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="https://www.linkedin.com/in/negar-tehranii">LinkedIn</a>
+          <a class="text-link" href="feed.xml">QA notes RSS</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="frame portfolio-footer">
+    <a class="wordmark identity" href="index.html"><span class="monogram" aria-hidden="true">NT</span> Negar Tehrani</a>
+    <a href="#main">Back to top ↑</a>
+  </footer>
 </body>
 </html>

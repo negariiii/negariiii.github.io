@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Negar's QA Notes</title>
+    <link>https://negariiii.github.io/</link>
+    <description>Practical software testing guides and browser-based QA exercises by Negar Tehrani.</description>
+    <language>en</language>
+    <atom:link href="https://negariiii.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Find the edge of a product rule</title>
+      <link>https://negariiii.github.io/#boundary-values</link>
+      <guid>https://negariiii.github.io/#boundary-values</guid>
+      <description>Apply boundary value analysis to a documented product rule.</description>
+    </item>
+    <item>
+      <title>Check a payment response</title>
+      <link>https://negariiii.github.io/practice.html#api</link>
+      <guid>https://negariiii.github.io/practice.html#api</guid>
+      <description>Review a simulated payment response and pick the assertion that detects the incorrect total.</description>
+    </item>
+  </channel>
+</rss>
